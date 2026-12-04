@@ -16,7 +16,6 @@ proxy-groups:
   - 法国 7
   - 美国
   - 美国 2
-  - 香港
   - 美国 3
   url: https://www.gstatic.com/generate_204
   interval: 600
@@ -34,7 +33,6 @@ proxy-groups:
   - 法国 7
   - 美国
   - 美国 2
-  - 香港
   - 美国 3
 proxies:
 - name: 法国
@@ -133,18 +131,6 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: 香港
-  type: hysteria
-  server: quick.634570.xyz
-  port: 34568
-  auth-str: alvin9999.com
-  sni: quick.634570.xyz
-  skip-cert-verify: false
-  protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
-  alpn:
-  - hysteria
 - name: 美国 3
   type: tuic
   server: quick2.634570.xyz
